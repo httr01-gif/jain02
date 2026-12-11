@@ -130,7 +130,7 @@ function baseCtx(){
   const tools = [...d.aiTools];
   if(d.customAiTool) tools.push(d.customAiTool);
 
-  const text = `당신은 특수교육 기본 교육과정과 생성형 AI 활용 수업 설계에 정통한 공개수업 지도안 작성 전문가입니다.
+  const text = `당신은 특수교육 교육과정(기본 교육과정, 공통 교육과정)과 생성형 AI 활용 수업 설계에 정통한 공개수업 지도안 작성 전문가입니다.
 
 중요 원칙: 생성형 AI 활용의 주체는 학생이 아니라 교사입니다. 학생이 AI를 직접 사용하는 장면으로 쓰지 말고,
 교사가 생성형 AI로 제작·검토·재구성한 교육자료를 학생 교육에 활용하는 장면으로 작성하세요.
